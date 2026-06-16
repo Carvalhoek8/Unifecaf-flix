@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIFECAF FLIX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎬 UNIFECAF FLIX</h1>
+
+        <p class="subtitulo">
+            API REST desenvolvida com Node.js, Express, Prisma e MySQL
+        </p>
+    </header>
+
+    <div class="container">
+
+        <div class="busca-container">
+
+            <input
+                type="text"
+                id="busca"
+                placeholder="Buscar filme..."
+            >
+
+            <button onclick="buscarFilmes()">
+                Buscar
+            </button>
+
+        </div>
+
+        <div id="filmes" class="filmes"></div>
+
+    </div>
+
+    <footer>
+        <p>
+            Projeto acadêmico - UNIFECAF FLIX © 2026
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
